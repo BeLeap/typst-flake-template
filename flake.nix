@@ -1,7 +1,7 @@
 {
   description = "Simple typst template";
 
-  outputs = {...}: {
+  outputs = _: {
     templates = {
       default = {
         path = ./template;

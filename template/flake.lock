@@ -11,11 +11,11 @@
         "wezterm-flake": "wezterm-flake"
       },
       "locked": {
-        "lastModified": 1797212908,
-        "narHash": "sha256-xCUD2MS+mSdKaHGnMsASP3thKA1H+TAB8sE6srycwes=",
+        "lastModified": 1797755365,
+        "narHash": "sha256-UGhpYtqKEN8YLIeKjjdKFMpCxIbe6sKCRbAFjpwpNSk=",
         "owner": "BeLeap",
         "repo": "nix-overlay",
-        "rev": "2687c70d3d61845d15f802d997d1f57c6202c363",
+        "rev": "bacc0c2305c3c79478fc4dd9be2437e26a5ef0d2",
         "type": "github"
       },
       "original": {
@@ -207,11 +207,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796961681,
-        "narHash": "sha256-qKfKNbrQdLlr6oLhAnLBy0DauTxLahtUDAolnDLX+2s=",
+        "lastModified": 1797616968,
+        "narHash": "sha256-pv6XUMHcBT2kuCpkmNAsArwMfWVDijc7woXOC/LqjFI=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "d80303f81960ce9fb2a936d5346dc2d84b847b6f",
+        "rev": "048a61b1bf7f1d58f3103da0f7f4b2da8e5c261c",
         "type": "github"
       },
       "original": {
@@ -223,11 +223,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "lastModified": 1798133650,
+        "narHash": "sha256-ejmD5mC0S2N2E7mJDaY4AW9CZSJ1CThjysHPc/swVrg=",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1151249.cdaea047fcab/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
@@ -252,11 +252,11 @@
     },
     "press": {
       "locked": {
-        "lastModified": 1797735155,
-        "narHash": "sha256-U0MLRsxYWX0nEM46e9CniuB9RVgLRQVEpYWXgVtZb4g=",
+        "lastModified": 1798342133,
+        "narHash": "sha256-ucCczog5mis7wbsi2h2DlyHqDaa/BkTraU3IQuNg2eQ=",
         "owner": "RossSmyth",
         "repo": "press",
-        "rev": "5ec2b02da6862bc3670c1e5dbb313bdb72bf3e1c",
+        "rev": "6a98b8be51e2e49dfc26ba608856aa0865c04eca",
         "type": "github"
       },
       "original": {
@@ -283,11 +283,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794561628,
-        "narHash": "sha256-oWtItM1eQqkp9OJXq2/Zo10Y9Vu9PDE6O8JRjj4+EkE=",
+        "lastModified": 1797093872,
+        "narHash": "sha256-qGbmxE1eJOYSeCiJwKjpc6Szh4Fn/G4E13Gd55hGqew=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "84edd48f141b0c8910dffdd0296ddd577e829132",
+        "rev": "4e81a34ecf6f8bb19dd28a404b2682af0ae7f6f3",
         "type": "github"
       },
       "original": {
@@ -393,11 +393,11 @@
       },
       "locked": {
         "dir": "nix",
-        "lastModified": 1797097646,
-        "narHash": "sha256-QbUvq0sJJMfCSqcdt19gxHDFRXVWnwXMXDxENk4sdt0=",
+        "lastModified": 1797596385,
+        "narHash": "sha256-A0uuG4VG74+aTgSPN1/UMkSeCEt11rjSSGIgk5JhzdY=",
         "owner": "wezterm",
         "repo": "wezterm",
-        "rev": "520c8a7daa3a112b63eb8ddf4f32c747c6f23167",
+        "rev": "e832d45d26b047f17f607a567294bc98e1cbcf2e",
         "type": "github"
       },
       "original": {
